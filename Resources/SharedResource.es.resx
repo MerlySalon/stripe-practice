@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+    <resheader name="version"><value>2.0</value></resheader>
+    <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+    <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+    <data name="InternalServerErrorTitle" xml:space="preserve"><value>Error interno del servidor</value></data>
+    <data name="GenericError" xml:space="preserve"><value>Ocurrió un error inesperado al procesar su solicitud.</value></data>
+    <data name="ForbiddenTitle" xml:space="preserve"><value>Prohibido</value></data>
+    <data name="BadRequestTitle" xml:space="preserve"><value>Solicitud inválida</value></data>
+    <data name="Billing.AuthorizationOrCurrencyFailed" xml:space="preserve"><value>Falló la autorización de la cuenta o la divisa no coincide</value></data>
+    <data name="Billing.RecordedAtInFuture" xml:space="preserve"><value>RecordedAt no puede ser posterior a la fecha y hora actual.</value></data>
+    <data name="Billing.InvalidRecordedAtFormat" xml:space="preserve"><value>RecordedAt debe tener el formato yyyy-MM-dd HH:mm:ss.</value></data>
+    <data name="Billing.InvalidPaymentData" xml:space="preserve"><value>El monto debe ser mayor que cero y la divisa es obligatoria.</value></data>
+</root>
