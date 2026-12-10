@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Stripe.Payments.Platform.U20201B772.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 using Stripe.Payments.Platform.U20201B772.Shared.Infrastructure.Persistence.EntityFrameworkCore.Interceptors;
+using Stripe.Payments.Platform.U20201B772.Merchants.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 
 namespace Stripe.Payments.Platform.U20201B772.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration;
 
@@ -23,7 +24,8 @@ public class AppDbContext(DbContextOptions options) : DbContext(options)
     {
         base.OnModelCreating(builder);
 
-        // Bounded context configurations will be added here (Merchants, Billing)
+        // Merchants Context
+        builder.ApplyMerchantsConfiguration();
 
         builder.UseSnakeCaseNamingConvention();
     }
